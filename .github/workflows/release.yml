@@ -177,7 +177,7 @@ jobs:
         # Trusted publishing needs npm >= 11.5.1; Node 22 ships npm 10.
         run: npm install --global npm@^11.5.1 && npm --version
       - name: Install wasm-bindgen CLI
-        uses: taiki-e/install-action@43dc658ea8a4fa76c68a84c0acd17c34169b6e2a # v2.90.12
+        uses: taiki-e/install-action@9f78f439ff4ba5688fff80825994fe9316579347 # v2.90.17
         with:
           tool: wasm-bindgen-cli@0.2.128
       - name: Build and test the package
